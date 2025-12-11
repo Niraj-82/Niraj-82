@@ -16,8 +16,6 @@ My work spans practical AI tools, evaluation pipelines, agent-based systems, med
 
 📊 Love building backend platforms, dashboards, data analytics tools
 
-📚 Preparing for GATE while developing advanced AI/ML projects
-
 ⚡ I enjoy solving problems and turning ideas into polished systems
 
 🌟 Featured Projects
@@ -129,4 +127,5 @@ Outside tech: cricket, movies, and exploring gadgets
 ❤️ Thanks for Visiting!
 
 If you find any project useful, feel free to star ⭐ my repositories.
+
 Always happy to collaborate on AI, automation, or real-time systems!
