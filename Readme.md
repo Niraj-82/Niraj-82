@@ -1,131 +1,86 @@
-💫 Hi, I’m Niraj Sawant
-AI Engineer | Full-Stack Developer | LLM Architect | Automation & CV Enthusiast
+Hi, I’m Niraj Ravindra Sawant
 
-I build intelligent systems that combine LLMs, Deep Learning, automation, real-time data pipelines, and full-stack engineering.
-My work spans practical AI tools, evaluation pipelines, agent-based systems, medical imaging, forecasting engines, and education tech.
+🎓 B.Tech Computer Engineering (Pursuing)
+📍 Navi Mumbai, India
+💡 Interests: AI/ML, LLM Systems, Time-Series Forecasting, Backend Engineering
 
-🚀 About Me
+I’m a Computer Engineering undergraduate passionate about building real-world AI systems—from forecasting and ML pipelines to LLM evaluation and real-time backends. I enjoy working with messy data, understanding why models behave the way they do, and turning ideas into scalable, usable systems.
 
-🤖 Passionate about building real-world AI products
+🔧 Technical Skills
 
-🧠 Strong in LLMs, RAG, NLP, embeddings, LangChain, evaluation pipelines
+Languages: Python, JavaScript, PHP, SQL
+AI / ML: Machine Learning, Time Series Forecasting, NLP, LLMs, RAG
+Frameworks: FastAPI, Flask, React
+Libraries: Pandas, NumPy, Scikit-learn, Statsmodels
+Databases: PostgreSQL, TimescaleDB, MySQL, SQLite, Firebase
+Other: REST APIs, WebSockets, Async Programming, Git, Postman
 
-🎯 Experience with Deep Learning, ViTs, Computer Vision, agent systems
+🚀 Featured Projects
+🔹 PharmaSense – AI-Based Medicine Demand Forecasting
 
-🌐 Comfortable with FastAPI, Flask, React, Firebase, PostgreSQL
+📌 Tech: Python, FastAPI, ARIMA, XGBoost, PostgreSQL, TimescaleDB
 
-📊 Love building backend platforms, dashboards, data analytics tools
+Built an end-to-end forecasting system using real-world time-series data.
 
-⚡ I enjoy solving problems and turning ideas into polished systems
+Combined ARIMA for seasonality and XGBoost for non-linear demand patterns.
 
-🌟 Featured Projects
-(Best Projects — High Resume Impact)
-🧠 InsightDocs — RAG Document QA System
+Implemented inventory risk alerts and dashboards for decision support.
+🔗 Repo: https://github.com/Niraj-82/PharmaSense
 
-A semantic search + retrieval-augmented generation system that lets users chat with their own documents.
-Tech: LangChain, OpenAI embeddings, ChromaDB, Python
-⭐ Shows: NLP, RAG, LLM orchestration, context-aware generation
+🔹 LLM Evaluation Pipeline
 
-🧪 LLM Evaluation Pipeline
+📌 Tech: Python, NLP, Sentence Transformers, HuggingFace (NLI)
 
-A modular evaluation system scoring LLM outputs for Relevance, Completeness & Hallucination using embeddings, NLI, and claim checks.
-Tech: HuggingFace, Sentence Transformers, Python
-⭐ Shows: LLM tooling, evaluation metrics, modular pipeline design
+Designed a modular pipeline to evaluate LLM outputs for relevance, completeness, and hallucinations.
 
-🧮 Math Adventures — Adaptive Learning (Tkinter)
+Uses embeddings, claim extraction, NLI checks, and fallback heuristics.
 
-AI-powered adaptive learning tool for kids (5–10) with dynamic difficulty adjustment.
-Tech: Python, Tkinter
-⭐ Shows: EdTech AI, adaptive engine design, GUI development
+Generates structured JSON reports with latency and cost estimates.
+🔗 Repo: https://github.com/Niraj-82/LLM-Evaluation-Pipeline
 
-📈 PharmaSense — AI Pharmaceutical Forecasting System
+🔹 Realtime AI Backend (WebSockets + Supabase)
 
-End-to-end AI forecasting for medicine demand using ARIMA + XGBoost + anomaly detection.
-Includes dashboards, user roles, and real-time alerts.
-Tech: FastAPI, PostgreSQL, TimescaleDB, ML
-⭐ Shows: ML pipelines, real-time AI systems, full-stack engineering
+📌 Tech: FastAPI, WebSockets, AsyncIO, Supabase (PostgreSQL)
 
-🛰️ ResQAI — Disaster Management & SOS System (Android)
+Built a real-time backend for streaming AI responses via WebSockets.
 
-Emergency reporting, incident detection, SOS alerts, shelter mapping, and AI-driven classification.
-Tech: Kotlin, Firebase, GPS, Maps API
-⭐ Shows: Mobile AI, real-time communication, safety tech
+Implemented async persistence and post-session summarization.
 
-👁️ Hand-Tracking Danger Detection (OpenCV)
+Designed event-driven architecture suitable for conversational AI systems.
 
-A classical CV system detecting hand proximity to a danger zone with SAFE / WARNING / DANGER states.
-Tech: OpenCV, NumPy
-⭐ Shows: Computer Vision, thresholding, real-time inference
+🔹 Patient Activity Forecasting
 
-💬 Story Collaboration Platform (PHP + MySQL)
+📌 Tech: Python, SARIMA, Random Forest, Pandas, Scikit-learn
 
-Interactive storytelling platform with login, editor, animations, night mode & collaboration features.
-Tech: PHP, MySQL, JS, HTML/CSS
-⭐ Shows: Full-stack web development
+Forecasted daily patient step counts using mobility time-series and clinical data.
 
-🧠 Vibe Matcher — Semantic Recommendation Using Embeddings
+Built baseline and multivariate models with proper temporal validation.
 
-Recommends items based on “vibe” using embedding similarity instead of keywords.
-Tech: OpenAI embeddings, cosine similarity, Python
-⭐ Shows: Vector search, semantic modeling, recommendation systems
+Added explainability using feature importance.
+🔗 Repo: https://github.com/Niraj-82/patient-activity-forecasting
 
-🔍 News Summarization & Sentiment Analysis Tool
+🔹 AI ATS Resume Optimizer
 
-Extracts and summarizes news, classifies sentiment with 92% accuracy.
-Tech: TextBlob, Newspaper3k, Tkinter
-⭐ Shows: NLP fundamentals and GUI integration
+📌 Tech: Flask, React, OpenAI/Gemini APIs, LaTeX
 
-📊 Instagram Reach Analysis & Prediction
+Full-stack AI app to enhance resumes and optimize ATS compatibility.
 
-Analyzed engagement patterns and built a reach prediction model (87% accuracy).
-Tech: Pandas, Scikit-learn, Plotly
-⭐ Shows: Data science + ML modeling
+Features live preview, AI feedback, ATS scoring, and PDF/DOCX export.
 
-🧪 Smart Dental Radiograph Identification (ViT) (If you do this project)
+📚 Currently Learning
 
-Medical imaging classification using Vision Transformers + augmentation.
-Tech: PyTorch, ViT, Deep Learning
-⭐ Shows: Advanced CV + medical AI + transformers
+Advanced Time-Series Forecasting
 
-🧩 Skills & Technologies
-Languages
+LLM Evaluation & Reliability
 
-Python · JavaScript · C++ · Java · SQL
+Scalable Backend Architectures
 
-AI / ML / LLM
+Cloud & Deployment (AWS basics)
 
-LangChain · Transformers · RAG · OpenAI API · Embeddings
-PyTorch · Sklearn · Vision Transformers · NLP · Computer Vision
+🤝 Let’s Connect
 
-Backend / Dev
+LinkedIn: https://www.linkedin.com/in/niraj-sawant10
 
-FastAPI · Flask · Node.js
-PostgreSQL · Firebase · SQLite
+GitHub: https://github.com/Niraj-82
 
-Tools
-
-Docker · Git · VS Code · Android Studio · Jupyter
-
-📫 Connect With Me
-
-🔗 LinkedIn — https://linkedin.com/in/niraj-sawant10
-
-🧑‍💻 GitHub — https://github.com/Niraj-82
-
-📧 Email — nirajsawant203@gmail.com
-
-⭐ Fun Things About Me
-
-I enjoy building AI tools more than traditional ML models
-
-I love combining AI + automation + UI/UX
-
-I’m fascinated by agent systems, RAG, and ViT-based CV
-
-Outside tech: cricket, movies, and exploring gadgets
-
-❤️ Thanks for Visiting!
-
-If you find any project useful, feel free to star ⭐ my repositories.
-
-Always happy to collaborate on AI, automation, or real-time systems!
+Email: nirajsawant203@gmail.com
