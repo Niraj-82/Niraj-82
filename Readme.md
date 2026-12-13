@@ -287,6 +287,5 @@ I'm always interested in connecting with developers, AI enthusiasts and people b
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Made%20with-❤️%20and%20Python-blue?style=flat-square" />
 
 </div>
