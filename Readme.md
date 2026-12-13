@@ -1,14 +1,12 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Niraj+Sawant+%F0%9F%91%8B;AI%2FLLM+Engineer;Building+Intelligent+AI+Agents;Turning+Ideas+Into+Real+Projects" />
-
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Niraj+Sawant+%F0%9F%91%8B;AI%2FLLM+Engineer;Agentic+AI+%7C+RAG+%7C+MCP;Building+Intelligent+Systems" alt="Typing SVG" />
 
 <h3>AI/LLM Engineer | Agentic AI | Backend Developer</h3>
 
 <p>
-Building intelligent systems. Exploring the future of AI. Turning ideas into reality.
+Building intelligent systems, experimenting with emerging AI technologies, and turning ideas into practical applications.
 </p>
 
 <img src="https://img.shields.io/badge/AI%20%26%20LLM-Engineering-8A2BE2?style=for-the-badge" />
@@ -21,9 +19,19 @@ Building intelligent systems. Exploring the future of AI. Turning ideas into rea
 <img src="https://img.shields.io/badge/GitHub-Niraj--82-181717?style=for-the-badge&logo=github" />
 </a>
 
+<a href="https://www.linkedin.com/in/niraj-sawant10/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<br/><br/>
+
 <a href="https://github.com/Niraj-82?tab=repositories">
 <img src="https://img.shields.io/badge/Explore-My%20Projects-2ea44f?style=for-the-badge&logo=github" />
 </a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Niraj-82&style=flat-square&color=blue" alt="Profile Views" />
 
 </div>
 
@@ -33,14 +41,14 @@ Building intelligent systems. Exploring the future of AI. Turning ideas into rea
 
 I'm a Computer Engineering undergraduate passionate about building **AI-powered applications, intelligent agents and scalable backend systems**.
 
-I enjoy taking AI concepts beyond experimentation and turning them into practical applications using LLMs, agent orchestration, RAG and modern backend technologies.
+My interests lie at the intersection of AI engineering and software development. I enjoy building systems that go beyond simple LLM interactions through reasoning, memory, retrieval, tool calling and workflow automation.
 
 - 🤖 Building multi-agent systems and LLM-powered applications.
 - 🧠 Exploring RAG, LLM evaluation and AI reliability.
 - ⚙️ Developing backend services using Python and FastAPI.
-- 🔗 Interested in MCP, tool calling and workflow orchestration.
+- 🔗 Working with MCP, API integrations and workflow orchestration.
 - 🏆 ET AI Hackathon 2026 – Semi-Finalist.
-- 🌱 Always experimenting, building and learning.
+- 🌱 Constantly experimenting, building and learning.
 
 ---
 
@@ -54,26 +62,28 @@ I enjoy taking AI concepts beyond experimentation and turning them into practica
 
 <b>Multi-Agent Enterprise Workflow Automation</b>
 
-A multi-agent system designed to automate enterprise IT onboarding through intelligent workflows and independent validation agents.
+A multi-agent system designed to automate enterprise IT onboarding through deterministic orchestration and independent validation agents.
 
 <b>Tech Stack</b>
 
-`LangGraph` `FastAPI` `Supabase` `MCP` `Groq` `Next.js`
+`LangGraph` `FastAPI` `Supabase` `MCP` `Groq` `Claude` `Next.js`
 
-- Seven-node deterministic workflow.
+- Seven-node workflow orchestration.
 - Parallel Security, HR, Policy and SLA validation.
-- RAG-based retrieval and tool calling.
-- Human-in-the-loop approvals.
-- Checkpointing and workflow recovery.
+- RAG-powered retrieval and plan generation.
+- Zero-trust MCP tool gateway.
+- Human approvals, checkpointing and recovery.
+
+<a href="https://github.com/Niraj-82/AutoOps">🔗 View Repository</a>
 
 </td>
 <td width="50%" valign="top">
 
 <h3>🧠 LLM Reliability and Hallucination Analysis</h3>
 
-<b>Evaluating Trustworthiness of LLM Responses</b>
+<b>Advanced LLM Response Evaluation</b>
 
-An extension of LLM evaluation techniques to analyze evidence, uncertainty and response reliability.
+An advanced evaluation system that analyzes response reliability using evidence, contextual signals and uncertainty detection.
 
 <b>Tech Stack</b>
 
@@ -82,9 +92,10 @@ An extension of LLM evaluation techniques to analyze evidence, uncertainty and r
 - Evidence matching and context comparison.
 - LLM-based self-evaluation.
 - Weighted reliability signals.
+- Linguistic uncertainty analysis.
 - Certain, Uncertain and Needs Verification classifications.
 
-<a href="https://github.com/krishpinto/KingMakers">View Repository →</a>
+<a href="https://github.com/Niraj-82/LLM-Reliability-and-Hallucination-Analysis">🔗 View Repository</a>
 
 </td>
 </tr>
@@ -92,38 +103,89 @@ An extension of LLM evaluation techniques to analyze evidence, uncertainty and r
 <tr>
 <td width="50%" valign="top">
 
-<h3>📊 IT Procurement Intelligence Platform</h3>
+<h3>🔌 MCP Crypto Server</h3>
 
-<b>Intelligent Procurement Workflow Automation</b>
+<b>Cryptocurrency Data and Analytics Backend</b>
 
-A backend-focused platform for managing procurement approvals, inventory reservations and license utilization.
+An asynchronous Python backend for cryptocurrency market data retrieval and analytics, designed to expose useful capabilities to AI applications.
 
 <b>Tech Stack</b>
 
-`FastAPI` `Temporal` `Kafka` `Redis` `PostgreSQL` `React`
+`Python` `FastAPI` `CCXT` `AsyncIO` `MCP`
 
-- Automated spend-based approval routing.
-- SLA monitoring and escalation.
-- Inventory reservation locks.
-- Event-driven microservices architecture.
+- Cryptocurrency exchange integrations.
+- Market data retrieval and technical indicators.
+- Portfolio analytics.
+- Asynchronous API architecture.
+- Caching, rate limiting and retry handling.
+
+<a href="https://github.com/Niraj-82/MCP-Crypto-Server">🔗 View Repository</a>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🔬 LLM Evaluation Pipeline</h3>
+<h3>💊 PharmaSense</h3>
 
-<b>Automated Evaluation of LLM Outputs</b>
+<b>AI-Based Pharmaceutical Supply Chain Forecasting</b>
 
-A modular evaluation framework for analyzing generated responses and identifying potential hallucinations.
+An AI-powered forecasting and inventory management system designed to support pharmaceutical supply chain decisions.
 
 <b>Tech Stack</b>
 
-`Python` `Sentence Transformers` `Hugging Face` `spaCy`
+`Python` `FastAPI` `ARIMA` `XGBoost` `PostgreSQL` `TimescaleDB`
 
-- Relevance and completeness scoring.
-- Claim extraction and evidence analysis.
-- NLI-based entailment and contradiction checks.
-- Latency and token-cost reports.
+- Time-series demand forecasting.
+- Machine learning model integration.
+- Inventory monitoring and alerts.
+- Forecasting dashboards.
+- Backend and database architecture.
+
+<a href="https://github.com/Niraj-82/pharma-supply-chain-forecast">🔗 View Repository</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>🏢 IT Procurement Automation</h3>
+
+<b>Enterprise Procurement Workflow Platform</b>
+
+A collaborative project focused on automating procurement workflows, approvals and inventory operations.
+
+<b>Tech Stack</b>
+
+`FastAPI` `Temporal` `Kafka` `Redis` `PostgreSQL` `Docker` `React`
+
+- Automated approval routing.
+- SLA monitoring and escalation.
+- Inventory reservation management.
+- Event-driven service integration.
+- Containerized deployment.
+
+<a href="https://github.com/AnoojShete/ProcurementAutomation">🔗 View Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>📚 InsightDocs AI</h3>
+
+<b>RAG-Based Document Question Answering</b>
+
+A document knowledge assistant that uses semantic retrieval to answer questions grounded in uploaded documents.
+
+<b>Tech Stack</b>
+
+`Python` `LangChain` `ChromaDB` `Sentence Transformers` `Ollama`
+
+- Document ingestion and processing.
+- Semantic search using embeddings.
+- Context-aware answer generation.
+- Vector database integration.
+- Local LLM-powered document Q&A.
+
+<a href="https://github.com/Niraj-82/InsightDocs_AI">🔗 View Repository</a>
 
 </td>
 </tr>
@@ -183,9 +245,6 @@ A modular evaluation framework for analyzing generated responses and identifying
 
 <img width="75%" src="https://streak-stats.demolab.com?user=Niraj-82&theme=tokyonight&hide_border=true" />
 
-<br/><br/>
-
-
 </div>
 
 ---
@@ -210,8 +269,14 @@ Recognized as a Semi-Finalist for building <b>AutoOps</b>, a multi-agent enterpr
 
 I'm always interested in connecting with developers, AI enthusiasts and people building innovative technology.
 
+<br/>
+
 <a href="https://github.com/Niraj-82">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/niraj-sawant10/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <br/><br/>
@@ -219,5 +284,9 @@ I'm always interested in connecting with developers, AI enthusiasts and people b
 <h3>💡 Build. Experiment. Learn. Repeat.</h3>
 
 <i>"Stay curious. Keep building. Make things that matter."</i> 🚀
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Made%20with-❤️%20and%20Python-blue?style=flat-square" />
 
 </div>
