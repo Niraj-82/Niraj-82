@@ -185,7 +185,6 @@ A modular evaluation framework for analyzing generated responses and identifying
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Niraj-82&theme=tokyo-night&hide_border=true&area=true" />
 
 </div>
 
