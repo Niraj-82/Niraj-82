@@ -1,86 +1,191 @@
-Hi, I’m Niraj Ravindra Sawant
+\<!-- HEADER -->
 
-🎓 B.Tech Computer Engineering (Pursuing)
-📍 Navi Mumbai, India
-💡 Interests: AI/ML, LLM Systems, Time-Series Forecasting, Backend Engineering
+\<div align="center">
 
-I’m a Computer Engineering undergraduate passionate about building real-world AI systems—from forecasting and ML pipelines to LLM evaluation and real-time backends. I enjoy working with messy data, understanding why models behave the way they do, and turning ideas into scalable, usable systems.
+# 👋 Hey, I'm Niraj Sawant
 
-🔧 Technical Skills
+### `AI/LLM Engineer` • `Agentic AI` • `Backend Developer`
 
-Languages: Python, JavaScript, PHP, SQL
-AI / ML: Machine Learning, Time Series Forecasting, NLP, LLMs, RAG
-Frameworks: FastAPI, Flask, React
-Libraries: Pandas, NumPy, Scikit-learn, Statsmodels
-Databases: PostgreSQL, TimescaleDB, MySQL, SQLite, Firebase
-Other: REST APIs, WebSockets, Async Programming, Git, Postman
+**Building intelligent systems. Exploring the future of AI. Turning ideas into reality.**
 
-🚀 Featured Projects
-🔹 PharmaSense – AI-Based Medicine Demand Forecasting
+\<br/>
 
-📌 Tech: Python, FastAPI, ARIMA, XGBoost, PostgreSQL, TimescaleDB
+\<a href="[https://github.com/Niraj-82](https://github.com/Niraj-82)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-Niraj--82-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Niraj--82-181717?style=for-the-badge\&logo=github)" />
+\</a>
+\<img src="[https://img.shields.io/badge/Focus-AI%20%26%20LLMs-blue?style=for-the-badge](https://img.shields.io/badge/Focus-AI%20%26%20LLMs-blue?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/ET%20AI%20Hackathon-2026%20Semi--Finalist-orange?style=for-the-badge](https://img.shields.io/badge/ET%20AI%20Hackathon-2026%20Semi--Finalist-orange?style=for-the-badge)" />
 
-Built an end-to-end forecasting system using real-world time-series data.
+\</div>
 
-Combined ARIMA for seasonality and XGBoost for non-linear demand patterns.
+---
 
-Implemented inventory risk alerts and dashboards for decision support.
-🔗 Repo: https://github.com/Niraj-82/PharmaSense
+## 🧑‍💻 About Me
 
-🔹 LLM Evaluation Pipeline
+I'm a Computer Engineering student passionate about building **AI-powered applications, intelligent agents and scalable backend systems**.
 
-📌 Tech: Python, NLP, Sentence Transformers, HuggingFace (NLI)
+I enjoy exploring how LLMs can move beyond simple conversations to perform meaningful tasks through reasoning, tool calling, memory and automation.
 
-Designed a modular pipeline to evaluate LLM outputs for relevance, completeness, and hallucinations.
+- 🤖 Building **Multi-Agent Systems and LLM-powered applications**
+- 🧠 Exploring **RAG, LLM Evaluation and AI Reliability**
+- ⚙️ Developing backend services using **Python and FastAPI**
+- 🔗 Interested in **MCP, API integrations and workflow orchestration**
+- 🏆 **ET AI Hackathon 2026 – Semi-Finalist**
+- 🌱 Always experimenting, building and learning something new.
 
-Uses embeddings, claim extraction, NLI checks, and fallback heuristics.
+---
 
-Generates structured JSON reports with latency and cost estimates.
-🔗 Repo: https://github.com/Niraj-82/LLM-Evaluation-Pipeline
+## 🚀 Featured Projects
 
-🔹 Realtime AI Backend (WebSockets + Supabase)
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-📌 Tech: FastAPI, WebSockets, AsyncIO, Supabase (PostgreSQL)
+### 🤖 AutoOps Orchestrator
 
-Built a real-time backend for streaming AI responses via WebSockets.
+**Multi-Agent Enterprise Workflow Automation**
 
-Implemented async persistence and post-session summarization.
+A multi-agent system designed to automate enterprise IT onboarding using intelligent workflows and independent validation agents.
 
-Designed event-driven architecture suitable for conversational AI systems.
+**Tech:** LangGraph · FastAPI · Supabase · MCP · Groq · Next.js
 
-🔹 Patient Activity Forecasting
+- Seven-node agent workflow
+- Parallel validation agents
+- RAG and tool calling
+- Human-in-the-loop approvals
+- Checkpointing and recovery
 
-📌 Tech: Python, SARIMA, Random Forest, Pandas, Scikit-learn
+\</td>
+\<td width="50%" valign="top">
 
-Forecasted daily patient step counts using mobility time-series and clinical data.
+### 🧠 LLM Reliability and Hallucination Analysis
 
-Built baseline and multivariate models with proper temporal validation.
+**Evaluating Trustworthiness of LLM Responses**
 
-Added explainability using feature importance.
-🔗 Repo: https://github.com/Niraj-82/patient-activity-forecasting
+An extension of LLM evaluation techniques to analyze evidence, uncertainty and response reliability.
 
-🔹 AI ATS Resume Optimizer
+**Tech:** Python · NLP · Gemini · Hugging Face
 
-📌 Tech: Flask, React, OpenAI/Gemini APIs, LaTeX
+- Evidence matching
+- Context comparison
+- LLM self-evaluation
+- Weighted reliability signals
+- Response classification
 
-Full-stack AI app to enhance resumes and optimize ATS compatibility.
+[View Project](https://github.com/krishpinto/KingMakers)
 
-Features live preview, AI feedback, ATS scoring, and PDF/DOCX export.
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-📚 Currently Learning
+### 📊 IT Procurement Intelligence Platform
 
-Advanced Time-Series Forecasting
+**Intelligent Procurement Workflow Automation**
 
-LLM Evaluation & Reliability
+A backend-focused platform for managing procurement approvals, inventory reservations and license utilization.
 
-Scalable Backend Architectures
+**Tech:** FastAPI · Temporal · Kafka · Redis · PostgreSQL · React
 
-Cloud & Deployment (AWS basics)
+- Automated approval routing
+- SLA monitoring and escalation
+- Inventory reservation locks
+- Event-driven architecture
 
-🤝 Let’s Connect
+\</td>
+\<td width="50%" valign="top">
 
-LinkedIn: https://www.linkedin.com/in/niraj-sawant10
+### 🔬 LLM Evaluation Pipeline
 
-GitHub: https://github.com/Niraj-82
+**Automated Evaluation of LLM Outputs**
 
-Email: nirajsawant203@gmail.com
+A modular evaluation framework for analyzing generated responses and identifying potential hallucinations.
+
+**Tech:** Python · Sentence Transformers · Hugging Face · spaCy
+
+- Relevance and completeness scoring
+- Claim extraction
+- NLI-based hallucination analysis
+- Latency and token-cost reports
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## ⚡ Tech Stack
+
+\<div align="center">
+
+### Languages
+
+\<img src="[https://skillicons.dev/icons?i=python,java,cpp,c,js,ts,php](https://skillicons.dev/icons?i=python,java,cpp,c,js,ts,php)" />
+
+### AI / Machine Learning
+
+\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=langchain\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge](https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)" />
+\<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/MCP-6C63FF?style=for-the-badge](https://img.shields.io/badge/MCP-6C63FF?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/RAG-0A7EA4?style=for-the-badge](https://img.shields.io/badge/RAG-0A7EA4?style=for-the-badge)" />
+
+### Backend & Databases
+
+\<img src="[https://skillicons.dev/icons?i=fastapi,flask,nodejs,postgres,mongodb,redis](https://skillicons.dev/icons?i=fastapi,flask,nodejs,postgres,mongodb,redis)" />
+
+### Frontend & Tools
+
+\<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css,docker,git,github,vscode](https://skillicons.dev/icons?i=react,nextjs,html,css,docker,git,github,vscode)" />
+
+\</div>
+
+---
+
+## 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Niraj-82&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Niraj-82\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Niraj-82&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Niraj-82\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>\<br/>
+
+\<img width="75%" src="[https://streak-stats.demolab.com?user=Niraj-82&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Niraj-82\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🏆 Achievements
+
+\<div align="center">
+
+\<img src="[https://img.shields.io/badge/🏆\_ET_AI_Hackathon_2026-Semi--Finalist-orange?style=for-the-badge](https://img.shields.io/badge/🏆_ET_AI_Hackathon_2026-Semi--Finalist-orange?style=for-the-badge)" />
+
+**The Economic Times**
+
+Built AutoOps, a multi-agent enterprise workflow automation solution recognized for innovation and real-world applicability.
+
+\</div>
+
+---
+
+## 🤝 Let's Connect
+
+\<div align="center">
+
+**Interested in AI, Agentic Systems, Open Source or building something interesting? Let's connect!**
+
+\<a href="[https://github.com/Niraj-82](https://github.com/Niraj-82)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+
+\<br/>\<br/>
+
+*“Stay curious. Keep building. Make things that matter.”* 🚀
+
+\</div>
