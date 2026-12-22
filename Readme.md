@@ -4,6 +4,8 @@
 
 <h3>AI &amp; Backend Engineering</h3>
 
+<img alt="Technical focus: agentic AI, LLM reliability, backend systems" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2500&amp;pause=1500&amp;color=16A085&amp;center=true&amp;vCenter=true&amp;width=560&amp;height=42&amp;repeat=false&amp;lines=Agentic+AI+%7C+Multi-agent+Systems;LLM+Reliability+%7C+Retrieval+Engineering;Python+%7C+Event-driven+Backends">
+
 Building reliable agentic workflows, evidence-grounded LLM applications, and event-driven software systems.
 
 <a href="https://niraj-82.github.io/"><img alt="Personal portfolio" src="https://img.shields.io/badge/Portfolio-Explore%20my%20work-16A085?style=for-the-badge&logo=firefoxbrowser&logoColor=white"></a>
