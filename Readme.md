@@ -1,291 +1,140 @@
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Niraj+Sawant+%F0%9F%91%8B;AI%2FLLM+Engineer;Agentic+AI+%7C+RAG+%7C+MCP;Building+Intelligent+Systems" alt="Typing SVG" />
+<h1>Niraj Sawant</h1>
 
-<h3>AI/LLM Engineer | Agentic AI | Backend Developer</h3>
+<h3>AI &amp; Backend Engineering</h3>
 
-<p>
-Building intelligent systems, experimenting with emerging AI technologies, and turning ideas into practical applications.
-</p>
+Building reliable agentic workflows, evidence-grounded LLM applications, and event-driven software systems.
 
-<img src="https://img.shields.io/badge/AI%20%26%20LLM-Engineering-8A2BE2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Agentic-AI-blue?style=for-the-badge" />
-<img src="https://img.shields.io/badge/ET%20AI%20Hackathon-2026%20Semi--Finalist-orange?style=for-the-badge" />
+<a href="https://niraj-82.github.io/"><img alt="Personal portfolio" src="https://img.shields.io/badge/Portfolio-Explore%20my%20work-16A085?style=for-the-badge&logo=firefoxbrowser&logoColor=white"></a>
+<a href="https://niraj-82.github.io/resume.html"><img alt="Résumé" src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-View%20CV-34495E?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/niraj-sawant10/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 
-<br/><br/>
+<br>
 
-<a href="https://github.com/Niraj-82">
-<img src="https://img.shields.io/badge/GitHub-Niraj--82-181717?style=for-the-badge&logo=github" />
-</a>
-
-<a href="https://www.linkedin.com/in/niraj-sawant10/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/Niraj-82?tab=repositories">
-<img src="https://img.shields.io/badge/Explore-My%20Projects-2ea44f?style=for-the-badge&logo=github" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Niraj-82&style=flat-square&color=blue" alt="Profile Views" />
+**Computer Engineering undergraduate · ET AI Hackathon 2026 semi-finalist**
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-I'm a Computer Engineering undergraduate passionate about building **AI-powered applications, intelligent agents and scalable backend systems**.
+I build applied AI and backend systems that go beyond a single model API call. My projects explore how retrieval, typed contracts, deterministic control flow, durable workflows, and human oversight can make intelligent applications more useful and dependable.
 
-My interests lie at the intersection of AI engineering and software development. I enjoy building systems that go beyond simple LLM interactions through reasoning, memory, retrieval, tool calling and workflow automation.
+- **Agentic systems:** stateful graph orchestration, MCP tool integration, human-in-the-loop workflows.
+- **LLM engineering:** retrieval-augmented generation, evidence-based evaluation, uncertainty analysis.
+- **Backend engineering:** FastAPI, event-driven services, workflow durability, database design, concurrency.
 
-- 🤖 Building multi-agent systems and LLM-powered applications.
-- 🧠 Exploring RAG, LLM evaluation and AI reliability.
-- ⚙️ Developing backend services using Python and FastAPI.
-- 🔗 Working with MCP, API integrations and workflow orchestration.
-- 🏆 ET AI Hackathon 2026 – Semi-Finalist.
-- 🌱 Constantly experimenting, building and learning.
+## Featured work
 
----
+### [AutoOps Orchestrator](https://github.com/Niraj-82/AutoOps)
+**Multi-agent enterprise IT onboarding · ET AI Hackathon 2026**
 
-## 🚀 Featured Projects
+A seven-node stateful workflow engine with deterministic routing, PostgreSQL checkpoints, typed LLM handoffs, similarity-gated retrieval and four parallel compliance guards. Sensitive actions remain subject to human approval.
+
+`LangGraph` `FastAPI` `pgvector` `MCP` `Supabase` `Next.js`
+
+[Read the case study](https://niraj-82.github.io/#autoops) · [Source code](https://github.com/Niraj-82/AutoOps)
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-<h3>🤖 AutoOps Orchestrator</h3>
-
-<b>Multi-Agent Enterprise Workflow Automation</b>
-
-A multi-agent system designed to automate enterprise IT onboarding through deterministic orchestration and independent validation agents.
-
-<b>Tech Stack</b>
-
-`LangGraph` `FastAPI` `Supabase` `MCP` `Groq` `Claude` `Next.js`
-
-- Seven-node workflow orchestration.
-- Parallel Security, HR, Policy and SLA validation.
-- RAG-powered retrieval and plan generation.
-- Zero-trust MCP tool gateway.
-- Human approvals, checkpointing and recovery.
-
-<a href="https://github.com/Niraj-82/AutoOps">🔗 View Repository</a>
-
+<h3><a href="https://github.com/AnoojShete/ProcurementAutomation">IT Procurement Intelligence Platform</a></h3>
+<p><b>Event-driven enterprise automation · Team project</b></p>
+<p>My contribution focuses on approval and inventory services: spend-tier routing, Temporal workflows with SLA escalation, and Redis-backed reservation locks to prevent double-booking.</p>
+<p><code>FastAPI</code> <code>Temporal</code> <code>Kafka</code> <code>Redis</code> <code>PostgreSQL</code></p>
+<a href="https://niraj-82.github.io/#procurement">Case study</a> · <a href="https://github.com/AnoojShete/ProcurementAutomation">Team repository</a>
 </td>
 <td width="50%" valign="top">
-
-<h3>🧠 LLM Reliability and Hallucination Analysis</h3>
-
-<b>Advanced LLM Response Evaluation</b>
-
-An advanced evaluation system that analyzes response reliability using evidence, contextual signals and uncertainty detection.
-
-<b>Tech Stack</b>
-
-`Python` `NLP` `Gemini` `Hugging Face`
-
-- Evidence matching and context comparison.
-- LLM-based self-evaluation.
-- Weighted reliability signals.
-- Linguistic uncertainty analysis.
-- Certain, Uncertain and Needs Verification classifications.
-
-<a href="https://github.com/Niraj-82/LLM-Reliability-and-Hallucination-Analysis">🔗 View Repository</a>
-
+<h3><a href="https://github.com/Niraj-82/LLM-Reliability-and-Hallucination-Analysis">LLM Reliability &amp; Hallucination Analysis</a></h3>
+<p><b>Explainable AI response evaluation</b></p>
+<p>Compares answers against source evidence using claim extraction, entailment, completeness, context-window comparison, and rule-based reliability labels with uncertainty explanations.</p>
+<p><code>Python</code> <code>Hugging Face</code> <code>NLI</code> <code>Gemini</code> <code>Next.js</code></p>
+<a href="https://niraj-82.github.io/#reliability">Case study</a> · <a href="https://github.com/Niraj-82/LLM-Reliability-and-Hallucination-Analysis">Source code</a>
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
-
-<h3>🔌 MCP Crypto Server</h3>
-
-<b>Cryptocurrency Data and Analytics Backend</b>
-
-An asynchronous Python backend for cryptocurrency market data retrieval and analytics, designed to expose useful capabilities to AI applications.
-
-<b>Tech Stack</b>
-
-`Python` `FastAPI` `CCXT` `AsyncIO` `MCP`
-
-- Cryptocurrency exchange integrations.
-- Market data retrieval and technical indicators.
-- Portfolio analytics.
-- Asynchronous API architecture.
-- Caching, rate limiting and retry handling.
-
-<a href="https://github.com/Niraj-82/MCP-Crypto-Server">🔗 View Repository</a>
-
+<h3><a href="https://github.com/Niraj-82/patent_analysis-">Patent Intelligence Platform</a></h3>
+<p><b>Semantic search &amp; research intelligence</b></p>
+<p>Uses semantic embeddings and FAISS vector search, combined with research signals, to discover relevant patents and explore technology landscapes.</p>
+<p><code>FastAPI</code> <code>FAISS</code> <code>Sentence Transformers</code> <code>Streamlit</code></p>
+<a href="https://niraj-82.github.io/#patent">Case study</a> · <a href="https://github.com/Niraj-82/patent_analysis-">Source code</a>
 </td>
 <td width="50%" valign="top">
-
-<h3>💊 PharmaSense</h3>
-
-<b>AI-Based Pharmaceutical Supply Chain Forecasting</b>
-
-An AI-powered forecasting and inventory management system designed to support pharmaceutical supply chain decisions.
-
-<b>Tech Stack</b>
-
-`Python` `FastAPI` `ARIMA` `XGBoost` `PostgreSQL` `TimescaleDB`
-
-- Time-series demand forecasting.
-- Machine learning model integration.
-- Inventory monitoring and alerts.
-- Forecasting dashboards.
-- Backend and database architecture.
-
-<a href="https://github.com/Niraj-82/pharma-supply-chain-forecast">🔗 View Repository</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>🏢 IT Procurement Automation</h3>
-
-<b>Enterprise Procurement Workflow Platform</b>
-
-A collaborative project focused on automating procurement workflows, approvals and inventory operations.
-
-<b>Tech Stack</b>
-
-`FastAPI` `Temporal` `Kafka` `Redis` `PostgreSQL` `Docker` `React`
-
-- Automated approval routing.
-- SLA monitoring and escalation.
-- Inventory reservation management.
-- Event-driven service integration.
-- Containerized deployment.
-
-<a href="https://github.com/AnoojShete/ProcurementAutomation">🔗 View Repository</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>📚 InsightDocs AI</h3>
-
-<b>RAG-Based Document Question Answering</b>
-
-A document knowledge assistant that uses semantic retrieval to answer questions grounded in uploaded documents.
-
-<b>Tech Stack</b>
-
-`Python` `LangChain` `ChromaDB` `Sentence Transformers` `Ollama`
-
-- Document ingestion and processing.
-- Semantic search using embeddings.
-- Context-aware answer generation.
-- Vector database integration.
-- Local LLM-powered document Q&A.
-
-<a href="https://github.com/Niraj-82/InsightDocs_AI">🔗 View Repository</a>
-
+<h3><a href="https://github.com/Niraj-82/InsightDocs_AI">InsightDocs AI</a></h3>
+<p><b>Retrieval-augmented document Q&amp;A</b></p>
+<p>Indexes content using embeddings, retrieves relevant passages through a local vector store, and supplies context to an LLM for document-based answers.</p>
+<p><code>Python</code> <code>LangChain</code> <code>ChromaDB</code> <code>Embeddings</code></p>
+<a href="https://niraj-82.github.io/#insightdocs">Case study</a> · <a href="https://github.com/Niraj-82/InsightDocs_AI">Source code</a>
 </td>
 </tr>
 </table>
 
----
+### Additional explorations
 
-## ⚡ Tech Stack
+| Project | Engineering focus |
+|---|---|
+| [Realtime AI Backend](https://github.com/Niraj-82/realtime-ai-backend) | WebSockets, simulated streaming LLM and persisted conversation sessions. |
+| [Learned Memory Invoice Agent](https://github.com/Niraj-82/learned-memory-invoice-agent) | Rule induction from human corrections and uncertainty escalation. |
+| [Pharmaceutical Supply Chain Forecast](https://github.com/Niraj-82/pharma-supply-chain-forecast) | Demand forecasting and inventory management. |
+| [LLM Evaluation Pipeline](https://github.com/Niraj-82/llm-evaluation-pipeline) | Modular response relevance, completeness, and evidence-based evaluation. |
 
-<div align="center">
-
-<h3>💻 Programming Languages</h3>
-
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,ts,php&theme=dark" />
-
-<br/><br/>
-
-<h3>🧠 AI / Machine Learning</h3>
-
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/RAG-0A7EA4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/MCP-6C63FF?style=for-the-badge" />
-
-<br/><br/>
-
-<h3>⚙️ Backend & Databases</h3>
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,postgres,mongodb,redis&theme=dark" />
-
-<br/><br/>
-
-<h3>🎨 Frontend & Development Tools</h3>
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,docker,git,github,vscode&theme=dark" />
-
-</div>
+[Explore all repositories](https://github.com/Niraj-82?tab=repositories)
 
 ---
 
-## 📊 GitHub Analytics
+## Technical toolkit
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<b>Languages</b><br><br>
+<img alt="Python, Java, C, C++, JavaScript, TypeScript and PHP" src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,php&theme=dark&perline=7">
+<p>Python · Java · C · C++ · SQL · JavaScript · TypeScript · PHP</p>
+</td>
+<td width="50%" valign="top">
+<b>AI &amp; ML</b><br><br>
+<img alt="TensorFlow and scikit-learn" src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark">
+<p>LLMs · LangGraph · LangChain · MCP · RAG · Hugging Face · Sentence Transformers</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<b>Backend &amp; data</b><br><br>
+<img alt="FastAPI, Node.js, PostgreSQL, Redis, Kafka" src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,redis,kafka&theme=dark">
+<p>FastAPI · Temporal · Kafka · PostgreSQL · Redis · pgvector · FAISS · ChromaDB</p>
+</td>
+<td width="50%" valign="top">
+<b>Frontend &amp; development</b><br><br>
+<img alt="React, Next.js, Docker, Git, GitHub Actions" src="https://skillicons.dev/icons?i=react,nextjs,docker,git,githubactions&theme=dark">
+<p>React · Next.js · Streamlit · Docker · Git · GitHub Actions</p>
+</td>
+</tr>
+</table>
+
+## GitHub activity
 
 <div align="center">
 
 <a href="https://github.com/Niraj-82">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Niraj-82&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="58%" alt="GitHub activity statistics for Niraj-82" src="https://github-readme-stats.vercel.app/api?username=Niraj-82&show_icons=true&hide_border=true&theme=transparent&title_color=16A085&icon_color=16A085">
 </a>
-
-<a href="https://github.com/Niraj-82">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niraj-82&layout=compact&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/Niraj-82?tab=repositories">
+  <img width="39%" alt="Most-used languages in public repositories" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niraj-82&layout=compact&hide_border=true&theme=transparent&title_color=16A085">
 </a>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Niraj-82&theme=tokyonight&hide_border=true" />
 
 </div>
 
----
-
-## 🏆 Achievements
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/ET%20AI%20Hackathon%202026-Semi--Finalist-orange?style=for-the-badge" />
-
-<h3>The Economic Times</h3>
-
-Recognized as a Semi-Finalist for building <b>AutoOps</b>, a multi-agent enterprise workflow automation solution.
-
-</div>
+For the full contribution history and latest work, see my [GitHub repositories](https://github.com/Niraj-82?tab=repositories).
 
 ---
 
-## 🤝 Let's Connect
-
 <div align="center">
 
-I'm always interested in connecting with developers, AI enthusiasts and people building innovative technology.
+**Interested in AI/ML, LLM engineering, Python and backend opportunities.**
 
-<br/>
-
-<a href="https://github.com/Niraj-82">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/niraj-sawant10/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<h3>💡 Build. Experiment. Learn. Repeat.</h3>
-
-<i>"Stay curious. Keep building. Make things that matter."</i> 🚀
-
-<br/><br/>
-
+[Portfolio](https://niraj-82.github.io/) · [Résumé](https://niraj-82.github.io/resume.html) · [LinkedIn](https://www.linkedin.com/in/niraj-sawant10/)
 
 </div>
